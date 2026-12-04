@@ -24,11 +24,27 @@ android {
         buildConfigField("String", "SKETCHUB_API_KEY", "\"${System.getenv("SKETCHUB_API_KEY")}\"")
     }
 
+    signingConfigs {
+        // "debug" is intentionally left to Android Gradle Plugin's default (~/.android/debug.keystore,
+        // generated automatically), so no keystore file or password lives in this repository.
+        release {
+            def releaseStore = System.getenv("SKETCHWARE_RELEASE_KEYSTORE")
+            if (releaseStore != null && !releaseStore.isEmpty() && file(releaseStore).exists()) {
+                storeFile = file(releaseStore)
+                storePassword = System.getenv("SKETCHWARE_RELEASE_STORE_PASSWORD")
+                keyAlias = System.getenv("SKETCHWARE_RELEASE_KEY_ALIAS")
+                keyPassword = System.getenv("SKETCHWARE_RELEASE_KEY_PASSWORD")
+            }
+        }
+    }
+
     buildTypes {
         release {
             minifyEnabled = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            signingConfig = signingConfigs.debug
+            // Signed with the CI/release keystore when SKETCHWARE_RELEASE_* env vars are provided;
+            // otherwise falls back to AGP's auto-generated debug keystore so local builds still work.
+            signingConfig = signingConfigs.release.storeFile != null ? signingConfigs.release : signingConfigs.debug
         }
     }
 
@@ -42,15 +58,6 @@ android {
         coreLibraryDesugaringEnabled = true
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
-    }
-
-    signingConfigs {
-        debug {
-            storeFile = file("../testkey.keystore")
-            storePassword = "testkey"
-            keyAlias = "testkey"
-            keyPassword = "testkey"
-        }
     }
 
     buildFeatures {
