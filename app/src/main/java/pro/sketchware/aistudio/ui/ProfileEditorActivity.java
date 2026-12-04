@@ -13,7 +13,6 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.button.MaterialButton;
-import com.google.android.material.color.MaterialColors;
 import com.google.android.material.progressindicator.LinearProgressIndicator;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
@@ -273,9 +272,7 @@ public class ProfileEditorActivity extends AppCompatActivity {
         testButton.setText(R.string.ai_editor_test);
         progress.setVisibility(View.INVISIBLE);
         testResult.setText(message);
-        testResult.setTextColor(MaterialColors.getColor(testResult, error
-                ? com.google.android.material.R.attr.colorError
-                : com.google.android.material.R.attr.colorPrimary));
+        testResult.setTextColor(error ? 0xFFF87171 : 0xFF4ADE80);
     }
 
     private void save() {
