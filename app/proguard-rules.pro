@@ -204,3 +204,6 @@
 -keepclassmembers class org.xml.sax.helpers.** { *; }
 -keep class com.fasterxml.jackson.** { *; }
 -keep class org.jetbrains.kotlin.ir.** { *; }
+
+# AI Studio: provider profiles are (de)serialised with Gson via reflection; keep field names stable.
+-keep class pro.sketchware.aistudio.provider.ProviderProfile { *; }

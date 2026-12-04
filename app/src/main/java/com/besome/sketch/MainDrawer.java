@@ -26,6 +26,7 @@ import dev.chrisbanes.insetter.Insetter;
 import dev.chrisbanes.insetter.Side;
 import mod.hilal.saif.activities.tools.AppSettings;
 import pro.sketchware.R;
+import pro.sketchware.aistudio.ui.StudioActivity;
 import pro.sketchware.activities.about.AboutActivity;
 import pro.sketchware.activities.main.activities.MainActivity;
 import pro.sketchware.utility.UI;
@@ -106,6 +107,10 @@ public class MainDrawer extends NavigationView {
             }
         } else if (id == R.id.app_settings) {
             Intent intent = new Intent(activity, AppSettings.class);
+            intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            activity.startActivity(intent);
+        } else if (id == R.id.ai_studio) {
+            Intent intent = new Intent(activity, StudioActivity.class);
             intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
             activity.startActivity(intent);
         } else if (id == R.id.create_release_keystore) {

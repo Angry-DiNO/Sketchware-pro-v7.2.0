@@ -255,6 +255,15 @@
             android:configChanges="orientation|screenSize"
             android:theme="@style/Theme.SketchwarePro.ProjectPreview" />
 
+        <activity
+            android:name="pro.sketchware.aistudio.ui.StudioActivity"
+            android:exported="false"
+            android:label="@string/ai_studio_title"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="pro.sketchware.aistudio.ui.ProfileEditorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
         <activity android:name="pro.sketchware.activities.settings.SettingsActivity" />
 
         <activity android:name="pro.sketchware.activities.resourceseditor.ResourcesEditorActivity" />

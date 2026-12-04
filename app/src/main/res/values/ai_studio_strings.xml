@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_studio_title">AI Studio</string>
+    <string name="ai_studio_drawer_menu_title">AI Studio</string>
+    <string name="ai_studio_nav_chat">Chat</string>
+    <string name="ai_studio_nav_new_chat">New chat</string>
+    <string name="ai_studio_nav_providers">Provider profiles</string>
+    <string name="ai_studio_nav_close">Close Studio</string>
+    <string name="ai_studio_open_drawer">Open navigation</string>
+    <string name="ai_studio_close_drawer">Close navigation</string>
+    <string name="ai_studio_drawer_subtitle">AI coding assistant</string>
+
+    <string name="ai_chat_empty_title">Start a conversation</string>
+    <string name="ai_chat_empty_subtitle">Ask about Android, Java or XML. Replies follow the language you write in.</string>
+    <string name="ai_chat_no_profile_title">No provider profile yet</string>
+    <string name="ai_chat_no_profile_subtitle">Add a provider profile with your API key to start chatting.</string>
+    <string name="ai_chat_add_profile">Add provider profile</string>
+    <string name="ai_chat_input_hint">Message</string>
+    <string name="ai_chat_send">Send</string>
+    <string name="ai_chat_stop">Stop</string>
+    <string name="ai_chat_banner_none">No active profile - tap to set up</string>
+    <string name="ai_chat_copied">Message copied</string>
+    <string name="ai_chat_empty_response">(The model returned an empty response.)</string>
+    <string name="ai_chat_no_key">The active profile has no usable API key. Open Provider profiles and enter the key again.</string>
+    <string name="ai_chat_no_active_profile">Set up a provider profile first.</string>
+
+    <string name="ai_providers_title">Provider profiles</string>
+    <string name="ai_providers_empty_title">No profiles yet</string>
+    <string name="ai_providers_empty_subtitle">Create a profile for Gemini, OpenAI, Claude, OpenRouter or any OpenAI-compatible server.</string>
+    <string name="ai_providers_add">Add profile</string>
+    <string name="ai_providers_active">Active</string>
+    <string name="ai_providers_key_saved">API key saved</string>
+    <string name="ai_providers_key_missing">No API key</string>
+    <string name="ai_providers_edit">Edit profile</string>
+    <string name="ai_providers_delete">Delete profile</string>
+    <string name="ai_providers_delete_title">Delete profile?</string>
+    <string name="ai_providers_delete_message">\"%1$s\" and its stored API key will be permanently removed.</string>
+    <string name="ai_providers_deleted">Profile deleted</string>
+    <string name="ai_providers_now_active">\"%1$s\" is now the active profile</string>
+
+    <string name="ai_editor_title_new">New profile</string>
+    <string name="ai_editor_title_edit">Edit profile</string>
+    <string name="ai_editor_name">Profile name</string>
+    <string name="ai_editor_provider">Provider</string>
+    <string name="ai_editor_base_url">API endpoint (base URL)</string>
+    <string name="ai_editor_api_key">API key</string>
+    <string name="ai_editor_api_key_keep">API key (leave empty to keep the saved key)</string>
+    <string name="ai_editor_model">Model ID</string>
+    <string name="ai_editor_temperature">Temperature</string>
+    <string name="ai_editor_max_tokens">Max output tokens</string>
+    <string name="ai_editor_timeout">Request timeout (seconds)</string>
+    <string name="ai_editor_test">Test connection</string>
+    <string name="ai_editor_testing">Testing...</string>
+    <string name="ai_editor_save">Save profile</string>
+    <string name="ai_editor_key_stored_note">The API key is encrypted with a key held in the Android Keystore and is never shown again.</string>
+    <string name="ai_editor_saved">Profile saved</string>
+    <string name="ai_editor_save_failed">Could not encrypt and store the API key on this device.</string>
+    <string name="ai_editor_test_ok">Connection OK (%1$d ms). Reply: %2$s</string>
+    <string name="ai_editor_test_failed">Connection failed: %1$s</string>
+    <string name="ai_editor_err_name">Enter a profile name</string>
+    <string name="ai_editor_err_url">Enter a valid URL</string>
+    <string name="ai_editor_err_https">HTTPS is required for this provider</string>
+    <string name="ai_editor_err_model">Enter a model ID</string>
+    <string name="ai_editor_err_key">An API key is required for this provider</string>
+    <string name="ai_editor_err_temperature">Temperature must be between 0 and %1$s</string>
+    <string name="ai_editor_err_tokens">Enter a number between 1 and 200000</string>
+    <string name="ai_editor_err_timeout">Enter a number between 5 and 600</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/ai_nav_chat"
+            android:checked="true"
+            android:icon="@drawable/ic_ai_chat"
+            android:title="@string/ai_studio_nav_chat" />
+        <item
+            android:id="@+id/ai_nav_providers"
+            android:icon="@drawable/ic_ai_providers"
+            android:title="@string/ai_studio_nav_providers" />
+    </group>
+    <item
+        android:id="@+id/ai_nav_new_chat"
+        android:icon="@drawable/ic_ai_add"
+        android:title="@string/ai_studio_nav_new_chat" />
+    <item
+        android:id="@+id/ai_nav_close"
+        android:icon="@drawable/ic_ai_close"
+        android:title="@string/ai_studio_nav_close" />
+</menu>
