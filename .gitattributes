@@ -1,0 +1,4 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+# NOTE: upstream tracks *.zip with Git LFS. This repo stores LFS pointer files as plain text;
+# CI replaces them with the real binaries from upstream (see .github/workflows/ai-studio-debug.yml).
